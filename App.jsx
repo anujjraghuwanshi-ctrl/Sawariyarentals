@@ -2373,12 +2373,6 @@ function CustomerView({ cars: carsProp, cities: citiesProp, onBook }) {
           setCityFilter(s.city || "All");
         }}
       />
-      <Plans
-        s={settings}
-        packages={packages}
-        decorations={decorations}
-        onOpen={(kind, item) => setSheet({ kind, item })}
-      />
       <CarsSection
         cars={cars}
         cities={cities}
@@ -2390,6 +2384,12 @@ function CustomerView({ cars: carsProp, cities: citiesProp, onBook }) {
           setCityFilter("All");
         }}
         onOpen={setDetailCar}
+      />
+      <Plans
+        s={settings}
+        packages={packages}
+        decorations={decorations}
+        onOpen={(kind, item) => setSheet({ kind, item })}
       />
       <Stats cars={cars} cities={cities} s={settings} />
       <Why />
